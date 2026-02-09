@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:padding="16dp" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:id="@+id/tvChat" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+    <EditText android:id="@+id/etMensagem" android:hint="Mensagem" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnEnviar" android:text="Enviar" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>

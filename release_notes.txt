@@ -1,0 +1,13 @@
+Release 1.0.0 - ALLIANCE
+
+Implementado:
+- Login Firebase e fluxo principal com papéis admin/membro.
+- CRUD base de eventos/ensaios com confirmação de presença.
+- Repertório com status finalizada e busca.
+- Chat em tempo real com Firestore.
+- Painel admin para gestão de usuários e notificações.
+- Notificações FCM + worker local de lembrete.
+
+Pendências recomendadas:
+- Cloud Functions para envio segmentado e lembretes robustos a cada 2h até 3 vezes.
+- Melhorar UX com RecyclerViews, paginação e estados de carregamento detalhados.

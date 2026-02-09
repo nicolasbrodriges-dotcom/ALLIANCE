@@ -1,0 +1,16 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function isAuth() { return request.auth != null; }
+    function isAdmin() { return isAuth() && firestore.get(/databases/(default)/documents/users/$(request.auth.uid)).data.role == 'admin'; }
+
+    match /songs/{allPaths=**} {
+      allow read: if isAuth();
+      allow write: if isAdmin() && request.resource.size < 20 * 1024 * 1024;
+    }
+
+    match /chat/{allPaths=**} {
+      allow read, write: if isAuth() && request.resource.size < 20 * 1024 * 1024;
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "project_info": {
+    "project_number": "000000000000",
+    "project_id": "alliance-exemplo",
+    "storage_bucket": "alliance-exemplo.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:000000000000:android:abcdef123456",
+        "android_client_info": {
+          "package_name": "br.alliance.app"
+        }
+      },
+      "api_key": [{ "current_key": "INSERIR_CHAVE_AQUI" }],
+      "services": {
+        "appinvite_service": { "other_platform_oauth_client": [] }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+./gradlew clean assembleDebug assembleRelease
+mkdir -p dist
+cp app/build/outputs/apk/debug/app-debug.apk dist/
+cp app/build/outputs/apk/release/app-release.apk dist/ || true

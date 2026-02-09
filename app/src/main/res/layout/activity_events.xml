@@ -1,0 +1,14 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+<LinearLayout android:orientation="vertical" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <EditText android:id="@+id/etTitulo" android:hint="Título" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etData" android:hint="Data ISO" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etLocal" android:hint="Endereço" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnNovoEvento" android:text="Criar/Atualizar evento" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etEventId" android:hint="ID do evento" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <RadioButton android:id="@+id/rbNaoVou" android:text="Não vou" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etJustificativa" android:hint="Justificativa (obrigatória se não vou)" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnConfirmar" android:text="Confirmar presença" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnDetalhe" android:text="Abrir detalhe" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/tvEventos" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>
+</ScrollView>
