@@ -1,0 +1,25 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAuth() { return request.auth != null; }
+    function isAdmin() {
+      return isAuth() && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    match /users/{uid} {
+      allow read: if isAuth();
+      allow write: if isAdmin();
+    }
+
+    match /events/{id}, /rehearsals/{id}, /songs/{id}, /adminLogs/{id}, /notificationsQueue/{id} {
+      allow read: if isAuth();
+      allow create, update, delete: if isAdmin();
+    }
+
+    match /chats/{bandId}/messages/{msgId} {
+      allow read, create: if isAuth();
+      allow update: if isAuth() && request.resource.data.readBy.hasAny([request.auth.uid]);
+      allow delete: if isAdmin();
+    }
+  }
+}

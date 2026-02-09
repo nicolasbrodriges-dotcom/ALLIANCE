@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ALLIANCE</string>
+    <string name="email">E-mail</string>
+    <string name="senha">Senha</string>
+    <string name="entrar">Entrar</string>
+    <string name="recuperar_senha">Recuperar senha</string>
+    <string name="perfil_atual">Perfil atual: %1$s</string>
+    <string name="eventos">Eventos</string>
+    <string name="repertorio">Repertório</string>
+    <string name="chat">Chat</string>
+    <string name="painel_admin">Painel Admin</string>
+    <string name="sair">Sair</string>
+</resources>

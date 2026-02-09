@@ -1,0 +1,8 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent"><LinearLayout android:orientation="vertical" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <EditText android:id="@+id/etNovoEmail" android:hint="E-mail novo usuário" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <RadioButton android:id="@+id/rbAdmin" android:text="Criar como admin" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnCriarUsuario" android:text="Criar usuário" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etTipoNotificacao" android:hint="Tipo: event/ensaio/news" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etMensagemNotificacao" android:hint="Mensagem" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnEnviarNotificacao" android:text="Enviar notificação" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout></ScrollView>

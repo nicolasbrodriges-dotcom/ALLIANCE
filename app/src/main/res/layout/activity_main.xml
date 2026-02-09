@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:padding="20dp" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:id="@+id/tvRole" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <Button android:id="@+id/btnEventos" android:text="@string/eventos" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnRepertorio" android:text="@string/repertorio" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnChat" android:text="@string/chat" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnAdmin" android:text="@string/painel_admin" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnLogout" android:text="@string/sair" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>
